@@ -119,7 +119,7 @@
 ## Uralic
 \# | ***Finnic*** | ***Permian*** | ***Ugric*** | ***Mari*** | ***Sámi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Estonian | Komi | Hungarian | Eastern Mari | Northern Sámi |
+1 | Estonian | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
 2 | Finnish | Udmurt
 
 ## Dravidian
