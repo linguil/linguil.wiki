@@ -238,7 +238,7 @@
 ## Basque
 \# | ***Basque*** |
 | ------------- | ------------- |
-1 | Basque |
+1 | ~~Basque~~ |
 
 ## Koreanic
 \# | ***Korean*** |
