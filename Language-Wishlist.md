@@ -1,16 +1,21 @@
 # Language Wishlist
 
 ## Austronesian
-\# | ***Oceanic*** | ***Malayo-Chamic*** | ***Philippine*** | ***Sumatran*** | ***Northern Luzon*** | ***Javanesic*** | ***Central Luzon*** | ***Sundanese*** | ***Maduresic*** | ***Barito*** | ***Bali-Sasak-Sumbawa*** | ***Chamorro*** | ***South Sulawesi*** | ***Timor-Babar*** | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~Javanese~~ | Kapampangan | Sundanese | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum |
-2 | Fijian | Betawi | Cebuano | Batak Simalungun | Pangasinan |
-3 | Hawaiian | Iban | Hiligaynon | Batak Toba |
-4 | Maori | ~~Indonesian~~ | ~~Tagalog~~ |
-5 | Marshallese | Malay | Waray |
-6 | Samoan | Minangkabau |
-7 | Tahitian |
-8 | Tongan |
+\# | ***Oceanic*** | ***Malayo-Chamic*** | ***Philippine*** | ***Sumatran*** | ***Northern Luzon*** | ***Javanesic*** | ***Central Luzon*** | ***Sundanese*** | ***Maduresic*** | ***Barito*** | ***Bali-Sasak-Sumbawa*** | ***Chamorro*** | ***South Sulawesi*** | ***Timor-Babar*** | ***Palauan*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~Javanese~~ | Kapampangan | Sundanese | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum | Palauan |
+2 | Cook Islands Māori | Iban | Cebuano | Batak Simalungun | Pangasinan |
+3 | Fijian | ~~Indonesian~~ | Hiligaynon | Batak Toba |
+4 | Gilbertese | Malay | ~~Tagalog~~ |
+5 | Hawaiian | Minangkabau | Waray |
+6 | Māori |
+7 | Marshallese |
+8 | Nauruan |
+9 | Niuean |
+10 | Samoan |
+11 | Tahitian |
+12 | Tongan |
+13 | Tuvaluan |
 
 ## Indo-European
 \# | ***Indo-Aryan*** | ***Romance*** | ***Balto-Slavic*** | ***Germanic*** | ***Iranian*** | ***Celtic*** | ***Albanian*** | ***Hellenic*** | ***Armenic***
@@ -24,15 +29,15 @@
 7 | Chhattisgarhi | Latin | Latvian | Frisian | Pashto |
 8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Sorani |
 9 | Dakhini | Lombard | Macedonian | Hunsrik | Tajik |
-10 | Dhivehi | Neapolitan | Polish | Icelandic | Xwarin |
-11 | Dogri | Occitan | ~~Russian~~ | Limburgish |
-12 | ~~Gujarati~~ | Papiamento | Serbian | Luxembourgish |
-13 | Haryanvi | ~~Portuguese~~ | Silesian | Norwegian |
-14 | ~~Hindi~~ | Romanian | Slovak | Swedish |
-15 | Kanauji | Sicilian | Slovenian | Yiddish |
-16 | Kashmiri | ~~Spanish~~ | Ukrainian |
-17 | Konkani | Venetian |
-18 | Lambadi |
+10 | Dhivehi | Monégasque | Montenegrin | Icelandic | Xwarin |
+11 | Dogri | Neapolitan | Polish | Limburgish |
+12 | ~~Gujarati~~ | Occitan | ~~Russian~~ | Luxembourgish |
+13 | Haryanvi | ~~Portuguese~~ | Serbian | Norwegian |
+14 | ~~Hindi~~ | Romanian | Silesian | Swedish |
+15 | Kanauji | Romansh | Slovak | Yiddish |
+16 | Kashmiri | Sicilian | Slovenian |
+17 | Konkani | ~~Spanish~~ | Ukrainian |
+18 | Lambadi | Venetian |
 19 | Magahi |
 20 | Maithili |
 21 | Malvi |
@@ -51,48 +56,55 @@
 34 | Sylheti |
 35 | ~~Urdu~~ |
 
-## Niger-Congo
-\# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Mande*** | ***Volta-Niger*** | ***Savannas*** | ***Tivoid*** | ***Cross River*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bemba | Akan | Fulfulde | Bambara | Igbo | Moore | Tiv | Ibibio |
-2 | Chichewa | Baoulé | Pulaar | Dyula | Yoruba | Sango |
-3 | Dombe | Ewe | Pular | N'Ko |
-4 | Gikuyu | Fon | Wolof | Susu |
-5 | Kikamba | Ga |
-6 | Kikongo |
-7 | Kinyarwanda |
-8 | Kiga |
-9 | Kirundi |
-10 | Kituba |
-11 | Lingala |
-12 | Luba-Kasai |
-13 | Luba-Katanga |
-14 | Luganda |
-15 | Ndau |
-16 | Northern Sotho |
-17 | Setswana |
-18 | Shona |
-19 | Southern Ndebele |
-20 | Southern Sotho |
-21 | Sukuma |
-22 | ~~Swahili~~ |
-23 | Swati |
-24 | Tsonga |
-25 | Tumbuka |
-26 | Umbundu |
-27 | Venda |
-28 | Xhosa |
-29 | Zulu |
+## Atlantic-Congo
+\# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Bemba | Akan | Fulfulde | Igbo | Yoruba | Mooré | Tiv | Ibibio | Zande |
+2 | Chichewa | Baoulé | Pulaar |
+3 | Dombe | Ewe | Pular |
+4 | Gikuyu | Fon | Wolof |
+5 | Kalanga | Ga |
+6 | Kikamba |
+7 | Kikongo |
+8 | Kinyarwanda |
+9 | Kiga |
+10 | Kirundi |
+11 | Kituba |
+12 | Lingala |
+13 | Luba-Kasai |
+14 | Luba-Katanga |
+15 | Luganda |
+16 | Nambya |
+17 | Ndau |
+18 | Northern Ndebele |
+19 | Northern Sotho |
+20 | Oshiwambo |
+21 | Sena |
+22 | Setswana |
+23 | Shingazija |
+24 | Shona |
+25 | Southern Ndebele |
+26 | Southern Sotho |
+27 | Sukuma |
+28 | ~~Swahili~~ |
+29 | Swati |
+30 | Tonga |
+31 | Tsonga |
+32 | Tumbuka |
+33 | Umbundu |
+34 | Venda |
+35 | Xhosa |
+36 | Zulu |
 
 ## Afro-Asiatic
-\# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiopic*** | ***Chadic*** | ***Canaanite*** |
+\# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiosemitic*** | ***Chadic*** | ***Canaanite*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 1 | Algerian Arabic | Afar | Central Atlas Tamazight | ~~Amharic~~ | ~~Hausa~~ | Hebrew |
-2 | Chadian Arabic | Oromo | Kabyle | Tigrinya |
-3 | ~~Egyptian Arabic~~ | Sidama | Tachelhit |
-4 | Gulf Arabic | Somali |
-5 | Hadrami Arabic |
-6 | Hassaniyya |
+2 | Chadian Arabic | Bilen | Kabyle | Tigre |
+3 | ~~Egyptian Arabic~~ | Oromo | Tachelhit | Tigrinya |
+4 | Gulf Arabic | Saho |
+5 | Hadrami Arabic | Sidama |
+6 | Hassaniyya | Somali |
 7 | Hijazi Arabic |
 8 | ~~Levantine Arabic~~ |
 9 | Libyan Arabic |
@@ -107,42 +119,15 @@
 18 | Ta'izzi-Adeni Arabic |
 19 | Tunisian Arabic |
 
-## Turkic
-\# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bashkir | Turkmen | Northern Uzbek | Tuvan | Chuvash |
-2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
-3 | Kazakh | South Azerbaijani | Uyghur |
-4 | Kyrgyz | ~~Turkish~~ |
-5 | Tatar |
-
-## Uralic
-\# | ***Finnic*** | ***Permian*** | ***Ugric*** | ***Mari*** | ***Sámi*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Estonian | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
-2 | Finnish | Udmurt
-
-## Dravidian
-\# | ***Tamil-Kannada*** | ***Teluguic*** | ***Southwestern Dravidian*** |
-| ------------- | ------------- | ------------- | ------------- |
-1 | ~~Kannada~~ | ~~Telugu~~ | Tulu |
-2 | Malayalam |
-3 | ~~Tamil~~ |
-
-## Austroasiatic
-\# | ***Vietic*** | ***Khmeric*** | ***Mundaic*** | ***Khasi-Palaung*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | ~~Vietnamese~~ | Khmer | Santali | Khasi |
-
 ## Sino-Tibetan
-\# | ***Sinitic*** | ***Tibeto-Burman*** | ***Kuki-Chin-Naga*** |
-| ------------- | ------------- | ------------- | ------------- |
-1 | Gan | Burmese | Hakha Chin |
-2 | Hainanese | Dzongkha | Manipuri |
-3 | Hakka | Jingpo | Mizo |
-4 | Huizhou | Kokborok |
-5 | Jin | Newar |
-6 | ~~Mandarin~~ | Tibetan |
+\# | ***Sinitic*** | ***Kuki-Chin-Naga*** | ***Bodic*** | ***Brahmaputran*** | ***Burmo-Qiangic*** | ***Himalayish*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Gan | Hakha Chin | Dzongkha | Jingpo | Burmese | Newar | 
+2 | Hainanese | Manipuri | Tibetan | Kokborok |
+3 | Hakka | Mizo |
+4 | Huizhou |
+5 | Jin |
+6 | ~~Mandarin~~ |
 7 | Min Bei |
 8 | Min Dong |
 9 | Min Nan |
@@ -150,14 +135,39 @@
 11 | Xiang |
 12 | ~~Yue~~ |
 
-## Nilo-Saharan
-\# | ***Nilotic*** | ***Songhay*** | ***Saharan*** |
-| ------------- | ------------- | ------------- | ------------- |
-1 | Acholi | Zarma | Yerwa Kanuri |
-2 | Alur |
+## Turkic
+\# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Bashkir | Gagauz | Northern Uzbek | Tuvan | Chuvash |
+2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
+3 | Kazakh | South Azerbaijani | Uyghur |
+4 | Kyrgyz | ~~Turkish~~ |
+5 | Tatar | Turkmen |
+
+## Uralic
+\# | ***Finnic*** | ***Permian*** | ***Ugric*** | ***Mari*** | ***Sámi*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Estonian | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
+2 | Finnish | Udmurt
+
+## Nilotic
+\# | ***Southern Luo*** | ***Dinka-Nuer*** | ***Northern Luo*** | ***Eastern Nilotic*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Acholi | Dinka | Shilluk | Bari |
+2 | Alur | Nuer |
 3 | Dholuo |
-4 | Dinka |
-5 | Nuer |
+
+## Austroasiatic
+\# | ***Vietic*** | ***Khmeric*** | ***Mundaic*** | ***Khasi-Palaung*** | ***Monic*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | ~~Vietnamese~~ | Khmer | Santali | Khasi | Mon |
+
+## Dravidian
+\# | ***Tamil-Kannada*** | ***Teluguic*** | ***Southwestern Dravidian*** |
+| ------------- | ------------- | ------------- | ------------- |
+1 | ~~Kannada~~ | ~~Telugu~~ | Tulu |
+2 | Malayalam |
+3 | ~~Tamil~~ |
 
 ## Mayan
 \# | ***Quichean-Mamean*** | ***Yucatecan*** |
@@ -183,20 +193,71 @@
 | ------------- | ------------- |
 1 | Eastern Huasteca Nahuatl |
 
+## Pano-Tacanan
+\# | ***Tacanan*** | ***Panoan*** |
+| ------------- | ------------- | ------------- |
+1 | Araona | Chácobo |
+2 | Cavineña |
+3 | Ese Ejja |
+4 | Tacana |
+
 ## Otomanguean
 \# | ***Popoloca-Zapotecan*** |
 | ------------- | ------------- |
 1 | Zapotec |
+
+## Tupian
+\# | ***Tupi-Guarani*** |
+| ------------- | ------------- |
+1 | Chawuncu |
+2 | Guarayu |
+3 | Paraguayan Guaraní |
+4 | Sirionó |
+
+## Arawakan
+\# | ***Moxos*** | ***Purus*** |
+| ------------- | ------------- | ------------- |
+1 | Baure | Yine
+2 | Ignaciano |
+3 | Pauna |
+4 | Trinitario |
+
+## Quechuan
+\# | ***Quechua II*** |
+| ------------- | ------------- |
+1 | Southern Quechua |
+
+## Saharan
+\# | ***Western Saharan*** |
+| ------------- | ------------- |
+1 | Yerwa Kanuri |
+
+## Songhay
+\# | ***Eastern Songhay*** |
+| ------------- | ------------- |
+1 | Zarma |
+
+## Zamucoan
+\# | ***Zamuco-Ayoreo*** |
+| ------------- | ------------- |
+1 | Ayoreo |
 
 ## Northwest Caucasian
 \# | ***Abaza–Abkhaz*** |
 | ------------- | ------------- |
 1 | Abkhaz |
 
-## Tupian
-\# | ***Tupi-Guarani*** |
+## Mande
+\# | ***Central Mande*** |
 | ------------- | ------------- |
-1 | Guaraní |
+1 | Bambara |
+2 | Dyula |
+3 | Susu |
+
+## Mataguayan
+\# | ***Wichi*** |
+| ------------- | ------------- |
+1 | Weenhayek |
 
 ## Mongolic-Khitan
 \# | ***Mongolic*** |
@@ -204,36 +265,56 @@
 1 | Buryat |
 2 | Mongolian |
 
+## Kartvelian
+\# | ***Karto-Zan*** |
+| ------------- | ------------- |
+1 | Georgian |
+
 ## Eskimo-Aleut
 \# | ***Inuit*** |
 | ------------- | ------------- |
 1 | Inuktut |
 2 | Kalaallisut |
 
-## Kartvelian
-\# | ***Karto-Zan*** |
-| ------------- | ------------- |
-1 | Georgian |
-
 ## Japonic
 \# | ***Japanesic*** |
 | ------------- | ------------- |
 1 | ~~Japanese~~ |
-
-## Cochimi-Yuman
-\# | ***Yuman*** |
-| ------------- | ------------- |
-1 | Quechua |
 
 ## Hmong-Mien
 \# | ***Hmongic*** |
 | ------------- | ------------- |
 1 | Hmong |
 
+## Mosetén-Chimané
+\# | ***Chimané*** |
+| ------------- | ------------- |
+1 | Chimané |
+
 ## Aymaran
 \# | ***Aymaran*** |
 | ------------- | ------------- |
 1 | Aymara |
+
+## Yuracaré
+\# | ***Yuracaré*** |
+| ------------- | ------------- |
+1 | Yuracaré |
+
+## Kunama
+\# | ***Kunama*** |
+| ------------- | ------------- |
+1 | Kunama |
+
+## Uru
+\# | ***Chipaya*** |
+| ------------- | ------------- |
+1 | Chipaya |
+
+## Movima
+\# | ***Movima*** |
+| ------------- | ------------- |
+1 | Movima |
 
 ## Basque
 \# | ***Basque*** |
