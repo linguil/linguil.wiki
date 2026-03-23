@@ -7,7 +7,7 @@
 2 | Awadhi | Corsican | Bosnian | Bavarian | Dari | Irish | Tosk Albanian |
 3 | Bajjika | Friulian | Bulgarian | Danish | Hazaragi | Manx |
 4 | ~~Bengali~~ | ~~French~~ | Croatian | Dutch | ~~Persian~~ | Scots Gaelic |
-5 | ~~Bhojpuri~~ | Galician | Czech | ~~English~~ | Kurmanji | Welsh |
+5 | ~~Bhojpuri~~ | Galician | ~~Czech~~ | ~~English~~ | Kurmanji | Welsh |
 6 | Bundeli | ~~Italian~~ | Latgalian | Faroese | Ossetian |
 7 | Chhattisgarhi | Latin | Latvian | Frisian | Pashto |
 8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Sorani |
@@ -17,7 +17,7 @@
 12 | ~~Gujarati~~ | Occitan | ~~Russian~~ | Luxembourgish |
 13 | Haryanvi | ~~Portuguese~~ | Serbian | Norwegian |
 14 | ~~Hindi~~ | Romanian | Silesian | Swedish |
-15 | Kanauji | Romansh | Slovak | Yiddish |
+15 | Kanauji | Romansh | ~~Slovak~~ | Yiddish |
 16 | Kashmiri | Sicilian | Slovenian |
 17 | Konkani | ~~Spanish~~ | Ukrainian |
 18 | Lambadi | Venetian |
@@ -218,8 +218,8 @@
 ## Uralic
 \# | ***Finnic*** | ***Permian*** | ***Ugric*** | ***Mari*** | ***Sámi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Estonian | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
-2 | Finnish | Udmurt
+1 | ~~Estonian~~ | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
+2 | ~~Finnish~~ | Udmurt
 
 ## Northeast Caucasian
 \# | ***Daghestanian*** | ***Nakh*** |
