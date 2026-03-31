@@ -73,6 +73,29 @@
 
 # AFRICA & GREATER MIDDLE EAST
 
+## Afro-Asiatic
+\# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiosemitic*** | ***Chadic*** | ***Canaanite*** | ***Aramaic*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Algerian Arabic | Afar | Central Atlas Tamazight | ~~Amharic~~ | ~~Hausa~~ | Hebrew | Syriac |
+2 | Chadian Arabic | Bilen | Kabyle | Tigre |
+3 | ~~Egyptian Arabic~~ | Oromo | Tachelhit | Tigrinya |
+4 | Gulf Arabic | Saho |
+5 | Hadrami Arabic | Sidama |
+6 | Hassaniyya | Somali |
+7 | Hijazi Arabic |
+8 | ~~Levantine Arabic~~ |
+9 | Libyan Arabic |
+10 | Maltese |
+11 | Mesopotamian Arabic |
+12 | ~~Modern Standard Arabic~~ |
+13 | Moroccan Arabic |
+14 | Najdi Arabic |
+15 | Sa'idi Arabic |
+16 | Sanaani Arabic |
+17 | ~~Sudanese Arabic~~ |
+18 | Ta'izzi-Adeni Arabic |
+19 | Tunisian Arabic |
+
 ## Atlantic-Congo
 \# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -112,29 +135,6 @@
 34 | Venda |
 35 | Xhosa |
 36 | Zulu |
-
-## Afro-Asiatic
-\# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiosemitic*** | ***Chadic*** | ***Canaanite*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Algerian Arabic | Afar | Central Atlas Tamazight | ~~Amharic~~ | ~~Hausa~~ | Hebrew |
-2 | Chadian Arabic | Bilen | Kabyle | Tigre |
-3 | ~~Egyptian Arabic~~ | Oromo | Tachelhit | Tigrinya |
-4 | Gulf Arabic | Saho |
-5 | Hadrami Arabic | Sidama |
-6 | Hassaniyya | Somali |
-7 | Hijazi Arabic |
-8 | ~~Levantine Arabic~~ |
-9 | Libyan Arabic |
-10 | Maltese |
-11 | Mesopotamian Arabic |
-12 | ~~Modern Standard Arabic~~ |
-13 | Moroccan Arabic |
-14 | Najdi Arabic |
-15 | Sa'idi Arabic |
-16 | Sanaani Arabic |
-17 | ~~Sudanese Arabic~~ |
-18 | Ta'izzi-Adeni Arabic |
-19 | Tunisian Arabic |
 
 ## Turkic
 \# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
