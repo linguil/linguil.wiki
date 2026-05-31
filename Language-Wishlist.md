@@ -1,3 +1,11 @@
+These languages have been selected as they:
+* have a large number of speakers,
+* are a national language,
+* have accessible translation resources, or
+* use a unique script.
+
+You are welcome to add languages that are not on this wishlist.
+
 # GLOBAL
 
 ## Indo-European
