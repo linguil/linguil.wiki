@@ -214,7 +214,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Hmong-Mien
 \# | ***Hmongic*** |
 | ------------- | ------------- |
-1 | Hmong |
+1 | ~~Hmong~~ |
 
 ## Koreanic
 \# | ***Korean*** |
