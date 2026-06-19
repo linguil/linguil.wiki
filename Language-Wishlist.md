@@ -47,7 +47,7 @@ You are welcome to add languages that are not on this wishlist.
 34 | Sylheti |
 35 | ~~Urdu~~ |
 
-# SOUTHEAST ASIA & OCEANIA
+# EAST ASIA & PACIFIC
 
 ## Austronesian
 \# | ***Oceanic*** | ***Malayo-Chamic*** | ***Philippine*** | ***Sumatran*** | ***Northern Luzon*** | ***Javanesic*** | ***Central Luzon*** | ***Sundanese*** | ***Maduresic*** | ***Barito*** | ***Bali-Sasak-Sumbawa*** | ***Chamorro*** | ***South Sulawesi*** | ***Timor-Babar*** | ***Palauan*** |
@@ -66,6 +66,22 @@ You are welcome to add languages that are not on this wishlist.
 12 | Tongan |
 13 | Tuvaluan |
 
+## Sino-Tibetan
+\# | ***Sinitic*** | ***Kuki-Chin-Naga*** | ***Bodic*** | ***Brahmaputran*** | ***Burmo-Qiangic*** | ***Himalayish*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Gan | Hakha Chin | Dzongkha | Jingpo | Burmese | Newar | 
+2 | Hainanese | Manipuri | Tibetan | Kokborok |
+3 | Hakka | Mizo |
+4 | Huizhou |
+5 | Jin |
+6 | ~~Mandarin~~ |
+7 | Min Bei |
+8 | Min Dong |
+9 | Min Nan |
+10 | ~~Wu~~ |
+11 | Xiang |
+12 | ~~Yue~~ |
+
 ## Austroasiatic
 \# | ***Vietic*** | ***Khmeric*** | ***Mundaic*** | ***Khasi-Palaung*** | ***Monic*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -79,7 +95,28 @@ You are welcome to add languages that are not on this wishlist.
 3 | Southern Thai |
 4 | ~~Thai~~ |
 
-# AFRICA & GREATER MIDDLE EAST
+## Mongolic-Khitan
+\# | ***Mongolic*** |
+| ------------- | ------------- |
+1 | Buryat |
+2 | Mongolian |
+
+## Japonic
+\# | ***Japanesic*** |
+| ------------- | ------------- |
+1 | ~~Japanese~~ |
+
+## Hmong-Mien
+\# | ***Hmongic*** |
+| ------------- | ------------- |
+1 | ~~Hmong~~ |
+
+## Koreanic
+\# | ***Korean*** |
+| ------------- | ------------- |
+1 | ~~Korean~~ |
+
+# MENA & CENTRAL ASIA
 
 ## Afro-Asiatic
 \# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiosemitic*** | ***Chadic*** | ***Canaanite*** | ***Aramaic*** |
@@ -103,6 +140,17 @@ You are welcome to add languages that are not on this wishlist.
 17 | ~~Sudanese Arabic~~ |
 18 | Ta'izzi-Adeni Arabic |
 19 | Tunisian Arabic |
+
+## Turkic
+\# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+1 | Bashkir | Gagauz | Northern Uzbek | Tuvan | Chuvash |
+2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
+3 | Kazakh | South Azerbaijani | Uyghur |
+4 | Kyrgyz | ~~Turkish~~ |
+5 | Tatar | Turkmen |
+
+# SUB-SAHARAN AFRICA
 
 ## Atlantic-Congo
 \# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
@@ -144,15 +192,6 @@ You are welcome to add languages that are not on this wishlist.
 35 | Xhosa |
 36 | Zulu |
 
-## Turkic
-\# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bashkir | Gagauz | Northern Uzbek | Tuvan | Chuvash |
-2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
-3 | Kazakh | South Azerbaijani | Uyghur |
-4 | Kyrgyz | ~~Turkish~~ |
-5 | Tatar | Turkmen |
-
 ## Nilotic
 \# | ***Southern Luo*** | ***Dinka-Nuer*** | ***Northern Luo*** | ***Eastern Nilotic*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -181,45 +220,6 @@ You are welcome to add languages that are not on this wishlist.
 \# | ***Kunama*** |
 | ------------- | ------------- |
 1 | Kunama |
-
-# EAST ASIA
-
-## Sino-Tibetan
-\# | ***Sinitic*** | ***Kuki-Chin-Naga*** | ***Bodic*** | ***Brahmaputran*** | ***Burmo-Qiangic*** | ***Himalayish*** |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Gan | Hakha Chin | Dzongkha | Jingpo | Burmese | Newar | 
-2 | Hainanese | Manipuri | Tibetan | Kokborok |
-3 | Hakka | Mizo |
-4 | Huizhou |
-5 | Jin |
-6 | ~~Mandarin~~ |
-7 | Min Bei |
-8 | Min Dong |
-9 | Min Nan |
-10 | ~~Wu~~ |
-11 | Xiang |
-12 | ~~Yue~~ |
-
-## Mongolic-Khitan
-\# | ***Mongolic*** |
-| ------------- | ------------- |
-1 | Buryat |
-2 | Mongolian |
-
-## Japonic
-\# | ***Japanesic*** |
-| ------------- | ------------- |
-1 | ~~Japanese~~ |
-
-## Hmong-Mien
-\# | ***Hmongic*** |
-| ------------- | ------------- |
-1 | ~~Hmong~~ |
-
-## Koreanic
-\# | ***Korean*** |
-| ------------- | ------------- |
-1 | ~~Korean~~ |
 
 # EUROPE
 
