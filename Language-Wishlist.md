@@ -12,15 +12,15 @@ You are welcome to add languages that are not on this wishlist.
 \# | ***Indo-Aryan*** | ***Romance*** | ***Balto-Slavic*** | ***Germanic*** | ***Iranian*** | ***Celtic*** | ***Albanian*** | ***Hellenic*** | ***Armenic***
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 1 | Assamese | Catalan | Belarusian | Afrikaans | Baluchi | Breton | Gheg Albanian | Greek | Armenian |
-2 | Awadhi | Corsican | Bosnian | Bavarian | Dari | Irish | Tosk Albanian |
-3 | Bajjika | Friulian | Bulgarian | Danish | Hazaragi | Manx |
-4 | ~~Bengali~~ | ~~French~~ | Croatian | Dutch | ~~Persian~~ | Scots Gaelic |
-5 | ~~Bhojpuri~~ | Galician | ~~Czech~~ | ~~English~~ | Kurmanji | Welsh |
-6 | Bundeli | ~~Italian~~ | Latgalian | Faroese | Ossetian |
-7 | Chhattisgarhi | Latin | Latvian | Frisian | Pashto |
-8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Sorani |
-9 | Dakhini | Lombard | Macedonian | Hunsrik | Tajik |
-10 | Dhivehi | Monégasque | Montenegrin | Icelandic | Xwarin |
+2 | Awadhi | Corsican | Bosnian | Bavarian | Hazaragi | Irish | Tosk Albanian |
+3 | Bajjika | Friulian | Bulgarian | Danish | ~~Persian~~ | Manx |
+4 | ~~Bengali~~ | ~~French~~ | Croatian | Dutch | Kurmanji | Scots Gaelic |
+5 | ~~Bhojpuri~~ | Galician | ~~Czech~~ | ~~English~~ | Ossetian | Welsh |
+6 | Bundeli | ~~Italian~~ | Latgalian | Faroese | Pashto |
+7 | Chhattisgarhi | Latin | Latvian | Frisian | Sorani |
+8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Tajik |
+9 | Dakhini | Lombard | Macedonian | Hunsrik | Xwarin |
+10 | Dhivehi | Monégasque | Montenegrin | Icelandic |
 11 | Dogri | Neapolitan | Polish | Limburgish |
 12 | ~~Gujarati~~ | Occitan | ~~Russian~~ | Luxembourgish |
 13 | Haryanvi | ~~Portuguese~~ | Serbian | Norwegian |
