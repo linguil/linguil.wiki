@@ -21,7 +21,7 @@ You are welcome to add languages that are not on this wishlist.
 8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Tajik |
 9 | Dakhini | Lombard | Macedonian | Hunsrik | Xwarin |
 10 | Dhivehi | Monégasque | Montenegrin | Icelandic |
-11 | Dogri | Neapolitan | Polish | Limburgish |
+11 | Dogri | Neapolitan | ~~Polish~~ | Limburgish |
 12 | ~~Gujarati~~ | Occitan | ~~Russian~~ | Luxembourgish |
 13 | Haryanvi | ~~Portuguese~~ | Serbian | Norwegian |
 14 | ~~Hindi~~ | Romanian | Silesian | Swedish |
@@ -155,7 +155,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Atlantic-Congo
 \# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bemba | Akan | Fulfulde | Igbo | Yoruba | Mooré | Tiv | Ibibio | Zande |
+1 | Bemba | Akan | Fulfulde | ~~Igbo~~ | Yoruba | Mooré | Tiv | Ibibio | Zande |
 2 | Chichewa | Baoulé | Pulaar |
 3 | Dombe | Ewe | Pular |
 4 | Gikuyu | Fon | Wolof |
@@ -166,7 +166,7 @@ You are welcome to add languages that are not on this wishlist.
 9 | Kiga |
 10 | Kirundi |
 11 | Kituba |
-12 | Lingala |
+12 | ~~Lingala~~ |
 13 | Luba-Kasai |
 14 | Luba-Katanga |
 15 | Luganda |
