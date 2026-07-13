@@ -52,10 +52,10 @@ You are welcome to add languages that are not on this wishlist.
 ## Austronesian
 \# | ***Oceanic*** | ***Malayo-Chamic*** | ***Philippine*** | ***Sumatran*** | ***Northern Luzon*** | ***Javanesic*** | ***Central Luzon*** | ***Sundanese*** | ***Maduresic*** | ***Barito*** | ***Bali-Sasak-Sumbawa*** | ***Chamorro*** | ***South Sulawesi*** | ***Timor-Babar*** | ***Palauan*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~Javanese~~ | Kapampangan | Sundanese | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum | Palauan |
+1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~Javanese~~ | Kapampangan | ~~Sundanese~~ | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum | Palauan |
 2 | Cook Islands Māori | Iban | Cebuano | Batak Simalungun | Pangasinan |
 3 | Fijian | ~~Indonesian~~ | Hiligaynon | Batak Toba |
-4 | Gilbertese | Malay | ~~Tagalog~~ |
+4 | Gilbertese | ~~Malay~~ | ~~Tagalog~~ |
 5 | Hawaiian | Minangkabau | Waray |
 6 | Māori |
 7 | Marshallese |
@@ -144,7 +144,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Turkic
 \# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bashkir | Gagauz | Northern Uzbek | Tuvan | Chuvash |
+1 | Bashkir | Gagauz | ~~Northern Uzbek~~ | Tuvan | Chuvash |
 2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
 3 | Kazakh | South Azerbaijani | Uyghur |
 4 | Kyrgyz | ~~Turkish~~ |
@@ -155,7 +155,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Atlantic-Congo
 \# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bemba | Akan | Fulfulde | ~~Igbo~~ | Yoruba | Mooré | Tiv | Ibibio | Zande |
+1 | Bemba | Akan | Fulfulde | ~~Igbo~~ | ~~Yoruba~~ | Mooré | Tiv | Ibibio | Zande |
 2 | Chichewa | Baoulé | Pulaar |
 3 | Dombe | Ewe | Pular |
 4 | Gikuyu | Fon | Wolof |
