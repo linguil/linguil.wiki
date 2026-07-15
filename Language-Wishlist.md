@@ -13,49 +13,49 @@ You are welcome to add languages that are not on this wishlist.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 1 | Assamese | Catalan | Belarusian | Afrikaans | Baluchi | Breton | Gheg Albanian | Greek | Armenian |
 2 | Awadhi | Corsican | Bosnian | Bavarian | Hazaragi | Irish | Tosk Albanian |
-3 | Bajjika | Friulian | Bulgarian | Danish | ~~Persian~~ | Manx |
-4 | ~~Bengali~~ | ~~French~~ | Croatian | Dutch | Kurmanji | Scots Gaelic |
-5 | ~~Bhojpuri~~ | Galician | ~~Czech~~ | ~~English~~ | Ossetian | Welsh |
-6 | Bundeli | ~~Italian~~ | Latgalian | Faroese | Pashto |
+3 | Bajjika | Friulian | Bulgarian | Danish | ~~**Persian**~~ | Manx |
+4 | ~~**Bengali**~~ | ~~**French**~~ | Croatian | Dutch | Kurmanji | Scots Gaelic |
+5 | ~~**Bhojpuri**~~ | Galician | ~~**Czech**~~ | ~~**English**~~ | Ossetian | Welsh |
+6 | Bundeli | ~~**Italian**~~ | Latgalian | Faroese | Pashto |
 7 | Chhattisgarhi | Latin | Latvian | Frisian | Sorani |
-8 | Chittagonian | Ligurian | Lithuanian | ~~German~~ | Tajik |
+8 | Chittagonian | Ligurian | Lithuanian | ~~**German**~~ | Tajik |
 9 | Dakhini | Lombard | Macedonian | Hunsrik | Xwarin |
 10 | Dhivehi | Monégasque | Montenegrin | Icelandic |
-11 | Dogri | Neapolitan | ~~Polish~~ | Limburgish |
-12 | ~~Gujarati~~ | Occitan | ~~Russian~~ | Luxembourgish |
-13 | Haryanvi | ~~Portuguese~~ | Serbian | Norwegian |
-14 | ~~Hindi~~ | Romanian | Silesian | Swedish |
-15 | Kanauji | Romansh | ~~Slovak~~ | Yiddish |
+11 | Dogri | Neapolitan | ~~**Polish**~~ | Limburgish |
+12 | ~~**Gujarati**~~ | Occitan | ~~**Russian**~~ | Luxembourgish |
+13 | Haryanvi | ~~**Portuguese**~~ | Serbian | Norwegian |
+14 | ~~**Hindi**~~ | Romanian | Silesian | Swedish |
+15 | Kanauji | Romansh | ~~**Slovak**~~ | Yiddish |
 16 | Kashmiri | Sicilian | Slovenian |
-17 | Konkani | ~~Spanish~~ | Ukrainian |
+17 | Konkani | ~~**Spanish**~~ | ~~**Ukrainian**~~ |
 18 | Lambadi | Venetian |
 19 | Magahi |
 20 | Maithili |
 21 | Malvi |
-22 | ~~Marathi~~ |
+22 | ~~**Marathi**~~ |
 23 | Marwari |
 24 | Nagpuri |
-25 | Nepali  |
-26 | Odia |
-27 | ~~Punjabi~~ |
+25 | ~~**Nepali**~~  |
+26 | ~~**Odia**~~ |
+27 | ~~**Punjabi**~~ |
 28 | Rangpuri |
 29 | Romani |
 30 | Sanskrit |
-31 | Saraiki |
-32 | Sindhi |
+31 | ~~**Saraiki**~~ |
+32 | ~~**Sindhi**~~ |
 33 | Sinhala |
 34 | Sylheti |
-35 | ~~Urdu~~ |
+35 | ~~**Urdu**~~ |
 
 # EAST ASIA & PACIFIC
 
 ## Austronesian
 \# | ***Oceanic*** | ***Malayo-Chamic*** | ***Philippine*** | ***Sumatran*** | ***Northern Luzon*** | ***Javanesic*** | ***Central Luzon*** | ***Sundanese*** | ***Maduresic*** | ***Barito*** | ***Bali-Sasak-Sumbawa*** | ***Chamorro*** | ***South Sulawesi*** | ***Timor-Babar*** | ***Palauan*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~Javanese~~ | Kapampangan | ~~Sundanese~~ | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum | Palauan |
+1 | Chuukese | Acehnese | Bikol | Batak Karo | Ilocano | ~~**Javanese**~~ | Kapampangan | ~~**Sundanese**~~ | Madurese | Malagasy | Balinese | Chamorro | Makassar | Tetum | Palauan |
 2 | Cook Islands Māori | Iban | Cebuano | Batak Simalungun | Pangasinan |
-3 | Fijian | ~~Indonesian~~ | Hiligaynon | Batak Toba |
-4 | Gilbertese | ~~Malay~~ | ~~Tagalog~~ |
+3 | Fijian | ~~**Indonesian**~~ | Hiligaynon | Batak Toba |
+4 | Gilbertese | ~~**Malay**~~ | ~~**Tagalog**~~ |
 5 | Hawaiian | Minangkabau | Waray |
 6 | Māori |
 7 | Marshallese |
@@ -69,23 +69,23 @@ You are welcome to add languages that are not on this wishlist.
 ## Sino-Tibetan
 \# | ***Sinitic*** | ***Kuki-Chin-Naga*** | ***Bodic*** | ***Brahmaputran*** | ***Burmo-Qiangic*** | ***Himalayish*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Gan | Hakha Chin | Dzongkha | Jingpo | Burmese | Newar | 
+1 | Gan | Hakha Chin | Dzongkha | Jingpo | ~~**Burmese**~~ | Newar | 
 2 | Hainanese | Manipuri | Tibetan | Kokborok |
-3 | Hakka | Mizo |
+3 | ~~**Hakka**~~ | Mizo |
 4 | Huizhou |
-5 | Jin |
-6 | ~~Mandarin~~ |
+5 | ~~**Jin**~~ |
+6 | ~~**Mandarin**~~ |
 7 | Min Bei |
 8 | Min Dong |
-9 | Min Nan |
-10 | ~~Wu~~ |
-11 | Xiang |
-12 | ~~Yue~~ |
+9 | ~~**Min Nan**~~ |
+10 | ~~**Wu**~~ |
+11 | ~~**Xiang**~~ |
+12 | ~~**Yue**~~ |
 
 ## Austroasiatic
 \# | ***Vietic*** | ***Khmeric*** | ***Mundaic*** | ***Khasi-Palaung*** | ***Monic*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | ~~Vietnamese~~ | Khmer | Santali | Khasi | Mon |
+1 | ~~**Vietnamese**~~ | Khmer | Santali | Khasi | Mon |
 
 ## Kra–Dai
 \# | ***Lao-Thai*** | ***Shanic*** |
@@ -93,61 +93,61 @@ You are welcome to add languages that are not on this wishlist.
 1 | Isan | Northern Thai |
 2 | Lao | Shan |
 3 | Southern Thai |
-4 | ~~Thai~~ |
+4 | ~~**Thai**~~ |
 
 ## Mongolic-Khitan
 \# | ***Mongolic*** |
 | ------------- | ------------- |
 1 | Buryat |
-2 | Mongolian |
+2 | ~~**Mongolian**~~ |
 
 ## Japonic
 \# | ***Japanesic*** |
 | ------------- | ------------- |
-1 | ~~Japanese~~ |
+1 | ~~**Japanese**~~ |
 
 ## Hmong-Mien
 \# | ***Hmongic*** |
 | ------------- | ------------- |
-1 | ~~Hmong~~ |
+1 | ~~**Hmong**~~ |
 
 ## Koreanic
 \# | ***Korean*** |
 | ------------- | ------------- |
-1 | ~~Korean~~ |
+1 | ~~**Korean**~~ |
 
 # MENA & CENTRAL ASIA
 
 ## Afro-Asiatic
 \# | ***Arabic*** | ***Cushitic*** | ***Amazigh*** | ***Ethiosemitic*** | ***Chadic*** | ***Canaanite*** | ***Aramaic*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Algerian Arabic | Afar | Central Atlas Tamazight | ~~Amharic~~ | ~~Hausa~~ | Hebrew | Syriac |
+1 | ~~**Algerian Arabic**~~ | Afar | Central Atlas Tamazight | ~~**Amharic**~~ | ~~**Hausa**~~ | Hebrew | Syriac |
 2 | Chadian Arabic | Bilen | Kabyle | Tigre |
-3 | ~~Egyptian Arabic~~ | Oromo | Tachelhit | Tigrinya |
+3 | ~~**Egyptian Arabic**~~ | Oromo | Tachelhit | Tigrinya |
 4 | Gulf Arabic | Saho |
 5 | Hadrami Arabic | Sidama |
 6 | Hassaniyya | Somali |
 7 | Hijazi Arabic |
-8 | ~~Levantine Arabic~~ |
+8 | ~~**Levantine Arabic**~~ |
 9 | Libyan Arabic |
 10 | Maltese |
 11 | Mesopotamian Arabic |
-12 | ~~Modern Standard Arabic~~ |
-13 | Moroccan Arabic |
+12 | ~~**Modern Standard Arabic**~~ |
+13 | ~~**Moroccan Arabic**~~ |
 14 | Najdi Arabic |
 15 | Sa'idi Arabic |
 16 | Sanaani Arabic |
-17 | ~~Sudanese Arabic~~ |
+17 | ~~**Sudanese Arabic**~~ |
 18 | Ta'izzi-Adeni Arabic |
 19 | Tunisian Arabic |
 
 ## Turkic
 \# | ***Kipchak*** | ***Oghuz*** | ***Karluk*** | ***Siberian*** | ***Bolgar*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bashkir | Gagauz | ~~Northern Uzbek~~ | Tuvan | Chuvash |
+1 | Bashkir | Gagauz | ~~**Northern Uzbek**~~ | Tuvan | Chuvash |
 2 | Crimean Tatar | North Azerbaijani | Southern Uzbek | Yakut |
 3 | Kazakh | South Azerbaijani | Uyghur |
-4 | Kyrgyz | ~~Turkish~~ |
+4 | Kyrgyz | ~~**Turkish**~~ |
 5 | Tatar | Turkmen |
 
 # SUB-SAHARAN AFRICA
@@ -155,7 +155,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Atlantic-Congo
 \# | ***Bantoid*** | ***Kwa*** | ***Senegambian*** | ***Igboid*** | ***Defoid*** | ***Gur*** | ***Tivoid*** | ***Delta Cross*** | ***Ubangi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Bemba | Akan | Fulfulde | ~~Igbo~~ | ~~Yoruba~~ | Mooré | Tiv | Ibibio | Zande |
+1 | Bemba | Akan | Fulfulde | ~~**Igbo**~~ | ~~**Yoruba**~~ | Mooré | Tiv | Ibibio | Zande |
 2 | Chichewa | Baoulé | Pulaar |
 3 | Dombe | Ewe | Pular |
 4 | Gikuyu | Fon | Wolof |
@@ -166,7 +166,7 @@ You are welcome to add languages that are not on this wishlist.
 9 | Kiga |
 10 | Kirundi |
 11 | Kituba |
-12 | ~~Lingala~~ |
+12 | ~~**Lingala**~~ |
 13 | Luba-Kasai |
 14 | Luba-Katanga |
 15 | Luganda |
@@ -182,7 +182,7 @@ You are welcome to add languages that are not on this wishlist.
 25 | Southern Ndebele |
 26 | Southern Sotho |
 27 | Sukuma |
-28 | ~~Swahili~~ |
+28 | ~~**Swahili**~~ |
 29 | Swati |
 30 | Tonga |
 31 | Tsonga |
@@ -226,8 +226,8 @@ You are welcome to add languages that are not on this wishlist.
 ## Uralic
 \# | ***Finnic*** | ***Permian*** | ***Ugric*** | ***Mari*** | ***Sámi*** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | ~~Estonian~~ | Komi | ~~Hungarian~~ | Eastern Mari | Northern Sámi |
-2 | ~~Finnish~~ | Udmurt
+1 | ~~**Estonian**~~ | Komi | ~~**Hungarian**~~ | Eastern Mari | Northern Sámi |
+2 | ~~**Finnish**~~ | Udmurt
 
 ## Northeast Caucasian
 \# | ***Daghestanian*** | ***Nakh*** |
@@ -247,16 +247,16 @@ You are welcome to add languages that are not on this wishlist.
 ## Basque
 \# | ***Basque*** |
 | ------------- | ------------- |
-1 | ~~Basque~~ |
+1 | ~~**Basque**~~ |
 
 # SOUTH ASIA
 
 ## Dravidian
 \# | ***Tamil-Kannada*** | ***Teluguic*** | ***Southwestern Dravidian*** |
 | ------------- | ------------- | ------------- | ------------- |
-1 | ~~Kannada~~ | ~~Telugu~~ | Tulu |
-2 | Malayalam |
-3 | ~~Tamil~~ |
+1 | ~~**Kannada**~~ | ~~**Telugu**~~ | Tulu |
+2 | ~~**Malayalam**~~ |
+3 | ~~**Tamil**~~ |
 
 # AMERICAS
 
