@@ -11,7 +11,7 @@ You are welcome to add languages that are not on this wishlist.
 ## Indo-European
 \# | ***Indo-Aryan*** | ***Romance*** | ***Balto-Slavic*** | ***Germanic*** | ***Iranian*** | ***Celtic*** | ***Albanian*** | ***Hellenic*** | ***Armenic***
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-1 | Assamese | Catalan | Belarusian | Afrikaans | Baluchi | Breton | Gheg Albanian | Greek | Armenian |
+1 | Assamese | Catalan | Belarusian | Afrikaans | Baluchi | Breton | Gheg Albanian | ~~**Greek**~~ | Armenian |
 2 | Awadhi | Corsican | Bosnian | Bavarian | Hazaragi | Irish | Tosk Albanian |
 3 | Bajjika | Friulian | Bulgarian | Danish | ~~**Persian**~~ | Manx |
 4 | ~~**Bengali**~~ | ~~**French**~~ | Croatian | Dutch | Kurmanji | Scots Gaelic |
