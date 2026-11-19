@@ -321,6 +321,11 @@ You are welcome to add languages that are not on this wishlist.
 1 | Inuktut |
 2 | Kalaallisut |
 
+## Iroquoian
+\# | ***Iroquoian*** |
+| ------------- | ------------- |
+1 | Cherokee |
+
 ## Mosetén-Chimané
 \# | ***Chimané*** |
 | ------------- | ------------- |
@@ -335,6 +340,11 @@ You are welcome to add languages that are not on this wishlist.
 \# | ***Yuracaré*** |
 | ------------- | ------------- |
 1 | Yuracaré |
+
+## Siouan
+\# | ***Dhegiha*** |
+| ------------- | ------------- |
+1 | Osage |
 
 ## Uru
 \# | ***Chipaya*** |
