@@ -22,22 +22,22 @@ You are welcome to add languages that are not on this wishlist.
 9 | Dakhini | Lombard | Macedonian | Hunsrik | Xwarin |
 10 | Dhivehi | Monégasque | Montenegrin | Icelandic |
 11 | Dogri | Neapolitan | ~~**Polish**~~ | Limburgish |
-12 | ~~**Gujarati**~~ | Occitan | ~~**Russian**~~ | Luxembourgish |
-13 | Haryanvi | ~~**Portuguese**~~ | Serbian | Norwegian |
-14 | ~~**Hindi**~~ | Romanian | Silesian | Swedish |
-15 | Kanauji | Romansh | ~~**Slovak**~~ | Yiddish |
-16 | Kashmiri | Sicilian | Slovenian |
-17 | Konkani | ~~**Spanish**~~ | ~~**Ukrainian**~~ |
-18 | Lambadi | Venetian |
-19 | Magahi |
-20 | Maithili |
-21 | Malvi |
-22 | ~~**Marathi**~~ |
-23 | Marwari |
-24 | Nagpuri |
-25 | ~~**Nepali**~~  |
-26 | ~~**Odia**~~ |
-27 | ~~**Punjabi**~~ |
+12 | Eastern Punjabi | Occitan | ~~**Russian**~~ | Luxembourgish |
+13 | ~~**Gujarati**~~ | ~~**Portuguese**~~ | Serbian | Norwegian |
+14 | Haryanvi | Romanian | Silesian | Swedish |
+15 | ~~**Hindi**~~ | Romansh | ~~**Slovak**~~ | Yiddish |
+16 | Kanauji | Sicilian | Slovenian |
+17 | Kashmiri | ~~**Spanish**~~ | ~~**Ukrainian**~~ |
+18 | Konkani | Venetian |
+19 | Lambadi |
+20 | Magahi |
+21 | Maithili |
+22 | Malvi |
+23 | ~~**Marathi**~~ |
+24 | Marwari |
+25 | Nagpuri |
+26 | ~~**Nepali**~~  |
+27 | ~~**Odia**~~ |
 28 | Rangpuri |
 29 | Romani |
 30 | Sanskrit |
@@ -46,6 +46,7 @@ You are welcome to add languages that are not on this wishlist.
 33 | Sinhala |
 34 | Sylheti |
 35 | ~~**Urdu**~~ |
+36 | ~~**Western Punjabi**~~ |
 
 # EAST ASIA & PACIFIC
 
